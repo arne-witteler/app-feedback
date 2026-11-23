@@ -1,0 +1,23 @@
+name: Funktion vorschlagen / Request a feature
+description: Eine Idee, wie Fristen besser werden kann. / An idea to make Fristen better.
+title: "Wunsch: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Was wünschst du dir? / What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Wofür würdest du es nutzen? / What would you use it for?
+  - type: input
+    id: app-version
+    attributes:
+      label: App-Version / App version
+  - type: input
+    id: system
+    attributes:
+      label: System

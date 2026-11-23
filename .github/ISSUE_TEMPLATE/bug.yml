@@ -1,0 +1,31 @@
+name: Fehler melden / Report a bug
+description: Etwas funktioniert nicht wie erwartet. / Something doesn't work as expected.
+title: "Fehler: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Und was hättest du erwartet? / And what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zum Nachstellen / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: app-version
+    attributes:
+      label: App-Version / App version
+  - type: input
+    id: system
+    attributes:
+      label: System
+  - type: markdown
+    attributes:
+      value: Issues sind öffentlich – bitte keine privaten Daten in Texte oder Screenshots. / Issues are public – please don't include private data.
