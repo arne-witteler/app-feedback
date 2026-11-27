@@ -1,8 +1,17 @@
 name: Funktion vorschlagen / Request a feature
-description: Eine Idee, wie Fristen besser werden kann. / An idea to make Fristen better.
+description: Eine Idee, wie die App besser werden kann. / An idea to make the app better.
 title: "Wunsch: "
 labels: [enhancement]
 body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - dddeadline
+        - hhhabits
+    validations:
+      required: true
   - type: textarea
     id: idea
     attributes:
