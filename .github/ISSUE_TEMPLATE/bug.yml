@@ -3,6 +3,15 @@ description: Etwas funktioniert nicht wie erwartet. / Something doesn't work as 
 title: "Fehler: "
 labels: [bug]
 body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - dddeadline
+        - hhhabits
+    validations:
+      required: true
   - type: textarea
     id: what-happened
     attributes:
