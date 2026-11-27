@@ -1,7 +1,11 @@
-# Fristen – Feedback
+# Feedback – dddeadline & hhhabits
 
-Hier sammeln wir Fehlerberichte und Wünsche für die App **Fristen** (iPhone, iPad, Mac).
-Den schnellsten Weg findest du in der App unter **Einstellungen → Feedback**.
+Hier sammeln wir Fehlerberichte und Wünsche für unsere Apps (iPhone, iPad, Mac):
+
+- **dddeadline** – Fristen und Countdowns
+- **hhhabits** – Gewohnheiten mit Serien
+
+Den schnellsten Weg findest du in der jeweiligen App unter **Einstellungen → Feedback**. Jede Meldung bekommt ein Label mit dem App-Namen.
 
 - [Fehler melden](../../issues/new?template=bug.yml)
 - [Funktion vorschlagen](../../issues/new?template=feature.yml)
@@ -10,4 +14,4 @@ Stimme mit 👍 für Wünsche, die dir wichtig sind. Bitte keine privaten Daten 
 
 ---
 
-Bug reports and feature requests for the **Fristen** app. In the app: **Settings → Feedback**. Upvote ideas with 👍. Issues are public, please don't share private data.
+Bug reports and feature requests for **dddeadline** and **hhhabits**. In the app: **Settings → Feedback**. Each report is labelled with the app. Upvote ideas with 👍. Issues are public, please don't share private data.
